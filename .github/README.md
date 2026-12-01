@@ -2,8 +2,6 @@
       <img src="https://raw.githubusercontent.com/NixOS/nixos-artwork/master/logo/nix-snowflake-colours.svg" width="96px" height="96px" />
   
   Zerodya's Nix Config
-
-  (WIP)
 </h1>
 </div>
 
@@ -26,8 +24,7 @@ Other directories:
 
 You can find more info in the README inside each directory.
 
-
 ## Screenshots
-<img width="2560" height="1440" alt="niri" src="https://github.com/user-attachments/assets/6f7b21e0-84d1-4f71-a781-0a69c2d99752" />
+<img width="2560" height="1440" alt="niri" src="https://github.com/user-attachments/assets/e909419e-922d-4882-8907-d205c497dcdd" />
 
 
