@@ -13,6 +13,7 @@
       ../../../system/modules/gaming/eva01.nix
       ../../../system/modules/denuvowo-hypervisor.nix
       ../../../system/modules/llm.nix
+      ../../../system/modules/packet-tracer.nix
       ../../../system/modules/rt-audio.nix
   ];
 
