@@ -1,4 +1,7 @@
+{ pkgs, ... }:
+
 {
+  # Macros
   services.keyd = {
       enable = true;
       keyboards.default = {
@@ -15,4 +18,14 @@
       };
     };
 
+  # Enable Vial configuration
+  environment.systemPackages = with pkgs; [
+    via
+    qmk
+    qmk-udev-rules
+  ];
+  services.udev.packages = [
+    pkgs.via
+    pkgs.qmk-udev-rules
+  ];
 }
