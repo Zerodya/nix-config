@@ -9,6 +9,9 @@
     gnome-disk-utility
     baobab # disk usage analyzer
 
+    # Keyboard
+    keypeek
+
     # Browsers
     ungoogled-chromium
     tor-browser

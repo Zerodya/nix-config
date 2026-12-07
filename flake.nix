@@ -154,7 +154,11 @@
           sops-nix.nixosModules.sops # Secret management
 
           # Personal packages
-          { nixpkgs.overlays = [( final: prev: {tonelib-gfx-478 = final.callPackage ./pkgs/tonelib-gfx-4.7.8 {}; keypeek = final.callPackage ./pkgs/keypeek {};} )]; }
+          { nixpkgs.overlays = [( final: prev: {
+            tonelib-gfx-478 = final.callPackage ./pkgs/tonelib-gfx-4.7.8 {}; 
+            keypeek = final.callPackage ./pkgs/keypeek {};
+            } )]; 
+          }
         ];
       };
 
@@ -190,7 +194,11 @@
           flatpaks.nixosModules.default # Declarative Flatpak
 
           # Personal packages
-          { nixpkgs.overlays = [( final: prev: {tonelib-gfx-478 = final.callPackage ./pkgs/tonelib-gfx-4.7.8 {}; keypeek = final.callPackage ./pkgs/keypeek {};} )]; }
+          { nixpkgs.overlays = [( final: prev: {
+            tonelib-gfx-478 = final.callPackage ./pkgs/tonelib-gfx-4.7.8 {}; 
+            keypeek = final.callPackage ./pkgs/keypeek {};
+            } )]; 
+          }
         ];
       };
 
