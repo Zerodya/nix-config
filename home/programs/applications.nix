@@ -36,6 +36,7 @@
 
     # Uni
     teams-for-linux
+    anki
 
     # Office
     libreoffice
